@@ -1,0 +1,18 @@
+{
+  "user_id": "user_001",
+  "name": "Alex",
+  "dietary_preferences": ["high_protein", "omnivore"],
+  "allergies": ["peanut", "shellfish"],
+  "excluded_ingredients": ["cilantro"],
+  "daily_targets": {
+    "calories": 2100.0,
+    "protein_g": 150.0,
+    "carbs_g": 210.0,
+    "fat_g": 70.0,
+    "tolerance_pct": 0.12
+  },
+  "weekly_budget": 65.0,
+  "currency": "USD",
+  "plan_days": 3,
+  "meals_per_day": 4
+}

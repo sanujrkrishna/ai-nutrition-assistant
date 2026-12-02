@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #10241d;
+    background-color: #f2f5f3;
+    background-image:
+      linear-gradient(180deg, rgba(242, 245, 243, 0.58) 0%, rgba(242, 245, 243, 0.72) 100%),
+      url("/images/page-backdrop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    line-height: 1.5;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #146c4b;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-banner-bg {
+  background-image:
+    linear-gradient(
+      95deg,
+      rgba(255, 255, 255, 0.92) 0%,
+      rgba(255, 255, 255, 0.82) 52%,
+      rgba(255, 255, 255, 0.22) 100%
+    ),
+    url("/images/culinary-hero-bg.jpg");
+  background-size: cover;
+  background-position: right center;
+}
+
+.frost-panel {
+  background-color: rgba(255, 255, 255, 0.93);
+  backdrop-filter: blur(10px);
+}

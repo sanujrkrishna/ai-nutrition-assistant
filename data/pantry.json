@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-12-02",
+  "items": [
+    {
+      "ingredient_id": "rolled_oats",
+      "quantity": 400.0,
+      "unit": "g",
+      "expires_in_days": 90
+    },
+    {
+      "ingredient_id": "brown_rice",
+      "quantity": 0.5,
+      "unit": "kg",
+      "expires_in_days": 120
+    },
+    {
+      "ingredient_id": "olive_oil",
+      "quantity": 250.0,
+      "unit": "ml",
+      "expires_in_days": 180
+    },
+    {
+      "ingredient_id": "eggs",
+      "quantity": 6.0,
+      "unit": "piece",
+      "expires_in_days": 10
+    },
+    {
+      "ingredient_id": "greek_yogurt",
+      "quantity": 200.0,
+      "unit": "g",
+      "expires_in_days": 5
+    },
+    {
+      "ingredient_id": "banana",
+      "quantity": 2.0,
+      "unit": "piece",
+      "expires_in_days": 4
+    }
+  ]
+}

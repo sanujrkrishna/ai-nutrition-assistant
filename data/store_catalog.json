@@ -1,0 +1,314 @@
+{
+  "products": [
+    {
+      "sku": "VG-CHICK-1000",
+      "store": "ValueGrocer",
+      "ingredient_id": "chicken_breast",
+      "product_name": "ValueGrocer Boneless Chicken Breast 1kg",
+      "pack_grams": 1000.0,
+      "price": 8.50,
+      "allergens": [],
+      "quality_score": 0.80
+    },
+    {
+      "sku": "OH-CHICK-500",
+      "store": "OrganicHub",
+      "ingredient_id": "chicken_breast",
+      "product_name": "OrganicHub Pasture-Raised Chicken Breast 500g",
+      "pack_grams": 500.0,
+      "price": 7.90,
+      "allergens": [],
+      "quality_score": 0.96
+    },
+    {
+      "sku": "FM-SALM-450",
+      "store": "FreshMart",
+      "ingredient_id": "salmon_fillet",
+      "product_name": "FreshMart Wild Salmon Fillets 450g",
+      "pack_grams": 450.0,
+      "price": 9.40,
+      "allergens": ["fish"],
+      "quality_score": 0.92
+    },
+    {
+      "sku": "VG-SALM-600",
+      "store": "ValueGrocer",
+      "ingredient_id": "salmon_fillet",
+      "product_name": "ValueGrocer Frozen Salmon Portions 600g",
+      "pack_grams": 600.0,
+      "price": 10.20,
+      "allergens": ["fish"],
+      "quality_score": 0.84
+    },
+    {
+      "sku": "VG-TOFU-400",
+      "store": "ValueGrocer",
+      "ingredient_id": "firm_tofu",
+      "product_name": "ValueGrocer Firm Tofu 400g",
+      "pack_grams": 400.0,
+      "price": 2.40,
+      "allergens": ["soy"],
+      "quality_score": 0.85
+    },
+    {
+      "sku": "OH-TOFU-400",
+      "store": "OrganicHub",
+      "ingredient_id": "firm_tofu",
+      "product_name": "OrganicHub Sprouted Firm Tofu 400g",
+      "pack_grams": 400.0,
+      "price": 3.60,
+      "allergens": ["soy"],
+      "quality_score": 0.95
+    },
+    {
+      "sku": "VG-EGGS-600",
+      "store": "ValueGrocer",
+      "ingredient_id": "eggs",
+      "product_name": "ValueGrocer Large Eggs 12ct (600g)",
+      "pack_grams": 600.0,
+      "price": 3.40,
+      "allergens": ["egg"],
+      "quality_score": 0.82
+    },
+    {
+      "sku": "OH-EGGS-600",
+      "store": "OrganicHub",
+      "ingredient_id": "eggs",
+      "product_name": "OrganicHub Pasture-Raised Eggs 12ct (600g)",
+      "pack_grams": 600.0,
+      "price": 5.80,
+      "allergens": ["egg"],
+      "quality_score": 0.95
+    },
+    {
+      "sku": "FM-GYOG-900",
+      "store": "FreshMart",
+      "ingredient_id": "greek_yogurt",
+      "product_name": "FreshMart 0% Greek Yogurt Tub 900g",
+      "pack_grams": 900.0,
+      "price": 4.90,
+      "allergens": ["dairy"],
+      "quality_score": 0.88
+    },
+    {
+      "sku": "OH-GYOG-500",
+      "store": "OrganicHub",
+      "ingredient_id": "greek_yogurt",
+      "product_name": "OrganicHub Grass-Fed Greek Yogurt 500g",
+      "pack_grams": 500.0,
+      "price": 4.50,
+      "allergens": ["dairy"],
+      "quality_score": 0.95
+    },
+    {
+      "sku": "FM-WHEY-500",
+      "store": "FreshMart",
+      "ingredient_id": "whey_protein",
+      "product_name": "FreshMart Pure Whey Isolate 500g",
+      "pack_grams": 500.0,
+      "price": 14.50,
+      "allergens": ["dairy"],
+      "quality_score": 0.92
+    },
+    {
+      "sku": "VG-WHEY-900",
+      "store": "ValueGrocer",
+      "ingredient_id": "whey_protein",
+      "product_name": "ValueGrocer Whey Protein Powder 900g",
+      "pack_grams": 900.0,
+      "price": 21.00,
+      "allergens": ["dairy"],
+      "quality_score": 0.84
+    },
+    {
+      "sku": "VG-OATS-1000",
+      "store": "ValueGrocer",
+      "ingredient_id": "rolled_oats",
+      "product_name": "ValueGrocer Rolled Oats 1kg",
+      "pack_grams": 1000.0,
+      "price": 3.20,
+      "allergens": [],
+      "quality_score": 0.85
+    },
+    {
+      "sku": "VG-RICE-1000",
+      "store": "ValueGrocer",
+      "ingredient_id": "brown_rice",
+      "product_name": "ValueGrocer Whole Grain Brown Rice 1kg",
+      "pack_grams": 1000.0,
+      "price": 2.90,
+      "allergens": [],
+      "quality_score": 0.84
+    },
+    {
+      "sku": "FM-QUIN-500",
+      "store": "FreshMart",
+      "ingredient_id": "quinoa",
+      "product_name": "FreshMart Tricolor Quinoa 500g",
+      "pack_grams": 500.0,
+      "price": 4.20,
+      "allergens": [],
+      "quality_score": 0.90
+    },
+    {
+      "sku": "VG-QUIN-1000",
+      "store": "ValueGrocer",
+      "ingredient_id": "quinoa",
+      "product_name": "ValueGrocer White Quinoa 1kg",
+      "pack_grams": 1000.0,
+      "price": 5.80,
+      "allergens": [],
+      "quality_score": 0.84
+    },
+    {
+      "sku": "VG-SWTP-1000",
+      "store": "ValueGrocer",
+      "ingredient_id": "sweet_potato",
+      "product_name": "ValueGrocer Sweet Potatoes 1kg",
+      "pack_grams": 1000.0,
+      "price": 2.60,
+      "allergens": [],
+      "quality_score": 0.85
+    },
+    {
+      "sku": "FM-SWTP-750",
+      "store": "FreshMart",
+      "ingredient_id": "sweet_potato",
+      "product_name": "FreshMart Organic Garnet Yams 750g",
+      "pack_grams": 750.0,
+      "price": 3.40,
+      "allergens": [],
+      "quality_score": 0.94
+    },
+    {
+      "sku": "VG-BROC-500",
+      "store": "ValueGrocer",
+      "ingredient_id": "broccoli",
+      "product_name": "ValueGrocer Broccoli Crowns 500g",
+      "pack_grams": 500.0,
+      "price": 2.20,
+      "allergens": [],
+      "quality_score": 0.84
+    },
+    {
+      "sku": "FM-BROC-500",
+      "store": "FreshMart",
+      "ingredient_id": "broccoli",
+      "product_name": "FreshMart Organic Broccoli Florets 500g",
+      "pack_grams": 500.0,
+      "price": 3.10,
+      "allergens": [],
+      "quality_score": 0.93
+    },
+    {
+      "sku": "VG-SPIN-300",
+      "store": "ValueGrocer",
+      "ingredient_id": "spinach",
+      "product_name": "ValueGrocer Baby Spinach Clamshell 300g",
+      "pack_grams": 300.0,
+      "price": 2.80,
+      "allergens": [],
+      "quality_score": 0.85
+    },
+    {
+      "sku": "OH-SPIN-300",
+      "store": "OrganicHub",
+      "ingredient_id": "spinach",
+      "product_name": "OrganicHub Triple-Washed Spinach 300g",
+      "pack_grams": 300.0,
+      "price": 4.10,
+      "allergens": [],
+      "quality_score": 0.96
+    },
+    {
+      "sku": "VG-BANA-1000",
+      "store": "ValueGrocer",
+      "ingredient_id": "banana",
+      "product_name": "ValueGrocer Bananas Bunch 1kg",
+      "pack_grams": 1000.0,
+      "price": 1.60,
+      "allergens": [],
+      "quality_score": 0.84
+    },
+    {
+      "sku": "FM-BLUE-350",
+      "store": "FreshMart",
+      "ingredient_id": "blueberries",
+      "product_name": "FreshMart Fresh Blueberries 350g",
+      "pack_grams": 350.0,
+      "price": 3.90,
+      "allergens": [],
+      "quality_score": 0.92
+    },
+    {
+      "sku": "VG-BLUE-500",
+      "store": "ValueGrocer",
+      "ingredient_id": "blueberries",
+      "product_name": "ValueGrocer Frozen Wild Blueberries 500g",
+      "pack_grams": 500.0,
+      "price": 4.20,
+      "allergens": [],
+      "quality_score": 0.88
+    },
+    {
+      "sku": "VG-ALMD-400",
+      "store": "ValueGrocer",
+      "ingredient_id": "almonds",
+      "product_name": "ValueGrocer Raw Almonds 400g",
+      "pack_grams": 400.0,
+      "price": 4.80,
+      "allergens": ["tree_nut"],
+      "quality_score": 0.86
+    },
+    {
+      "sku": "FM-ALMD-350",
+      "store": "FreshMart",
+      "ingredient_id": "almonds",
+      "product_name": "FreshMart Roasted Almonds (May contain peanut traces) 350g",
+      "pack_grams": 350.0,
+      "price": 3.80,
+      "allergens": ["tree_nut", "peanut"],
+      "quality_score": 0.82
+    },
+    {
+      "sku": "VG-OLIV-500",
+      "store": "ValueGrocer",
+      "ingredient_id": "olive_oil",
+      "product_name": "ValueGrocer Extra Virgin Olive Oil 500ml",
+      "pack_grams": 460.0,
+      "price": 6.50,
+      "allergens": [],
+      "quality_score": 0.86
+    },
+    {
+      "sku": "VG-CHCK-500",
+      "store": "ValueGrocer",
+      "ingredient_id": "chickpeas",
+      "product_name": "ValueGrocer Cooked Chickpeas 500g",
+      "pack_grams": 500.0,
+      "price": 1.80,
+      "allergens": [],
+      "quality_score": 0.85
+    },
+    {
+      "sku": "VG-PBUT-500",
+      "store": "ValueGrocer",
+      "ingredient_id": "peanut_butter",
+      "product_name": "ValueGrocer Natural Peanut Butter 500g",
+      "pack_grams": 500.0,
+      "price": 3.50,
+      "allergens": ["peanut"],
+      "quality_score": 0.85
+    },
+    {
+      "sku": "FM-SHRM-400",
+      "store": "FreshMart",
+      "ingredient_id": "shrimp",
+      "product_name": "FreshMart Peeled Tiger Shrimp 400g",
+      "pack_grams": 400.0,
+      "price": 8.90,
+      "allergens": ["shellfish"],
+      "quality_score": 0.90
+    }
+  ]
+}
