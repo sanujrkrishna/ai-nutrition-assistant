@@ -75,8 +75,10 @@ def create_app(settings: AgentSettings | None = None) -> FastAPI:
     agent = NutritionShoppingAgent(settings=active_settings)
 
     app = FastAPI(
-        title="Personal Nutrition & Smart Shopping Agent API",
+        title="AI Nutrition & Smart Shopping Assistant API",
         version="0.1.0",
+        docs_url="/docs",
+        redoc_url="/redoc",
     )
 
     app.add_middleware(
@@ -86,6 +88,14 @@ def create_app(settings: AgentSettings | None = None) -> FastAPI:
         allow_methods=["*"],
         allow_headers=["*"],
     )
+
+    @app.get("/")
+    def root() -> dict[str, str]:
+        return {
+            "status": "ok",
+            "service": "AI Nutrition & Smart Shopping Assistant API",
+            "docs": "/docs",
+        }
 
     @app.get("/api/defaults", response_model=DefaultsResponse)
     def get_defaults() -> DefaultsResponse:
