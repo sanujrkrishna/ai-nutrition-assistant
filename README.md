@@ -2,6 +2,10 @@
 
 A full-stack personal nutrition planner and smart grocery shopping agent built with **Python**, **FastAPI**, **React (TypeScript + Tailwind CSS)**, and **Google Gemini**.
 
+## Live Demo
+- **Web App (Frontend):** [https://ai-nutrition-assistant-ui.onrender.com](https://ai-nutrition-assistant-ui.onrender.com)
+- **FastAPI Backend (API):** [https://ai-nutrition-assistant-41lt.onrender.com](https://ai-nutrition-assistant-41lt.onrender.com) ([Swagger Docs](https://ai-nutrition-assistant-41lt.onrender.com/docs))
+
 ## Features
 - **Personalized Meal Planning:** Generates multi-day meal plans aligned with target calories and macronutrients (protein, carbs, fats).
 - **Pantry & Allergen Awareness:** Deducts existing pantry stock automatically (`g`, `kg`, `ml`, `l`, `piece`) and filters out dietary exclusions or allergen conflicts.
@@ -73,7 +77,4 @@ python -m src.agent.cli
 python -m pytest -v
 ```
 
-## Deployment Configuration
-- **Backend (`Procfile`):** `web: uvicorn src.api.server:app --host 0.0.0.0 --port $PORT`
-- **CORS (`ALLOWED_ORIGINS`):** Comma-separated list of allowed frontend origins (defaults to `http://localhost:5173,http://127.0.0.1:5173`)
-- **Frontend (`VITE_API_URL`):** Set in `frontend/.env` (see `frontend/.env.example`) to point to your deployed FastAPI URL
+
